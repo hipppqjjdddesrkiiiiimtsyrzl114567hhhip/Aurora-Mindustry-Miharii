@@ -145,7 +145,7 @@ Aurora is a Java/JVM mod. The project ZIP contains source code and assets; Mindu
 For the exact installation/test sequence, see `BUILD-AND-INSTALL-v2.0.4.6.md`.
 
 ## Build
-
+   
 ```text
 ./gradlew jar
 ```
